@@ -1,140 +1,88 @@
-# Hi, I'm Ankit Borkar 👋
+# Ankit Borkar
 
-[![LinkedIn](https://img.shields.io/badge/-LinkedIn-0072b1?&style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/ankit-borkar-056552191/)
-[![GitHub](https://img.shields.io/badge/-GitHub-181717?&style=for-the-badge&logo=github&logoColor=white)](https://github.com/TeAcHaCk)
-[![Email](https://img.shields.io/badge/-Email-D14836?&style=for-the-badge&logo=gmail&logoColor=white)](mailto:borkarankitank@gmail.com)
+**Digital Forensics & Incident Response (DFIR) · Cyber Threat Intelligence · Security Research**
 
----
+I’m a part-time cybersecurity researcher at PES University’s Center for Information Security, Forensics and Cyber Resilience (C-ISFCR) and a former cybersecurity analyst at ZeroFox India. I build tools for memory, network, and mobile investigations and use threat intelligence to put forensic findings in context.
 
-## 🔭 About Me
+Bengaluru, India · B.Tech in Computer Science and Engineering, PES University (2024)
 
-Cybersecurity Analyst at **ZeroFox India** with a research background in digital forensics and a published author in *eForensics Magazine*. My work spans mobile and wearable forensics, payment security, threat intelligence, and SOC operations. I bring a researcher's curiosity to operational security — comfortable digging into rooted Android devices with ADB and MitmProxy in one window, and triaging real-world threats on the ZeroFox platform in the next.
+[![Portfolio](https://img.shields.io/badge/Portfolio-teachack.github.io-0F766E?style=for-the-badge&logo=githubpages&logoColor=white)](https://teachack.github.io/)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge)](https://www.linkedin.com/in/ankit-borkar-056552191/)
+[![Email](https://img.shields.io/badge/Email-Contact-334155?style=for-the-badge)](mailto:borkarankitank@gmail.com)
 
-🎓 B.Tech in Computer Science — **PES University** (2024)  
-📍 Bangalore, India  
-🏆 **Oxygen Forensics Scholarship Award (2025)** — 1 of 2 students selected globally
+## Featured work
 
----
+### Project ANVESHAK
 
-## 💼 Experience
+AI-assisted information warfare detection and threat intelligence prototype for law enforcement. The workflow brings together open-source intelligence collection, narrative analysis, and evidence packaging for analyst review. In October 2026, I co-presented and demoed the prototype with Dr. Sapna V. M. at **c0c0n 2026’s Law Enforcement Agencies (LEA) track** in Kochi. [Conference agenda](https://india.c0c0n.org/2026/agenda)
 
-### 🛡️ Cyber Security Analyst — ZeroFox India *(Jul 2025 – Present)*
-- Identify and analyze cyber risks and attack vectors using the ZeroFox platform to protect enterprise customers from digital threats
-- Create security alerts and escalate critical incidents while ensuring timely threat mitigation
-- Collaborate with internal threat intelligence teams to develop targeted security solutions aligned with customer risk profiles
+### MemoryLens and PCAP AI
 
-### 🔬 Research Assistant — ISFCR, PES University *(May 2024 – Jul 2025)*
-- Conducted **UPI Payment Security Analysis** comparing UPI 1.0 vs. 2.0 using real-time packet analysis on Google Pay & PhonePe
-- Led **wearable forensics** investigations, successfully extracting 75% of forensic data from smartwatches and fitness bands
-- Authored the **Open-Source Mobile Forensics Manual** detailing forensic extractions on rooted smartphones and bootloader security gaps
-- Contributed to IAM and insider-threat research to strengthen organizational security posture
+- **MemoryLens** combines Volatility 3 with an LLM-assisted investigation workflow for triaging artifacts from memory dumps. [eForensics issue](https://eforensicsmag.com/download/ai-augmented-forensic-analysis/)
+- **PCAP AI** extracts network flows from packet captures, scores anomalies, and maps findings to MITRE ATT&CK for structured reporting. [eForensics issue](https://eforensicsmag.com/download/ai-augmented-forensic-analysis/)
 
-### 🧪 Research Intern — ISFCR, PES University *(Jan 2024 – May 2024)*
-- Researched forensic extractions on Poco, Vivo, and Oppo devices — bootloader unlocking, rooting, and OS modifications using ADB, TWRP, Magisk
-- Improved digital forensic case-processing efficiency by **40%** through open-source workflow optimization
-- Published in *eForensics Magazine* Vol. 12 No. 05
+### Mobile and wearable forensics · UPI security
 
----
+- **Mobile and wearable forensics:** Evaluated open-source methods for acquiring and analyzing artifacts from Android phones and smartwatch companion apps. Authored the *Open-Source Mobile Forensics Manual* for rooted Android workflows.
+- **UPI payment security:** Compared UPI 1.0 and 2.0, focusing on device binding and payment app behavior.
 
-## 📚 Publications
+### Mehfil Games
 
-📖 **Data Recovery in Mobile Forensics: Leveraging Open-Source Tools for Physical Acquisition and Analysis**  
-*eForensics Magazine, Vol. 12 No. 05 (2024)*
+I founded **Mehfil Games**, an independent game studio. Its first title, **Mehfil Poker**, is a social Texas Hold’em game for Android. [Visit Mehfil Games](https://mehfilgames.com/)
 
-📘 **Open-Source Mobile Forensics Manual** *(2024)*  
-A comprehensive guide to forensic extraction on rooted Android devices, with deep coverage of bootloader security gaps.
+## Publications
 
----
+| Publication | Venue |
+| --- | --- |
+| [A Memory Forensics Approach – Classifying File-Based and Fileless Malware Using Machine Learning](https://ns.eurekamag.com/research/109/013/109013013.php) | *Journal of South India Medicolegal Association*, 2026 special edition, pp. 169–176 |
+| [MemoryLens: Reimagining Volatile Memory Analysis with Agentic AI](https://eforensicsmag.com/download/ai-augmented-forensic-analysis/) | *eForensics Magazine*, April 2026 |
+| [PCAP AI: Bridging Classical Network Forensics with LLM-Powered Intelligence](https://eforensicsmag.com/download/ai-augmented-forensic-analysis/) | *eForensics Magazine*, April 2026 |
+| [Forensic Analysis of Wearable Technology: Insights from Smartwatch Data](https://doi.org/10.1007/978-3-031-98036-7_28) | Springer, *Artificial Intelligence Driven Forensics*, pp. 489–519. First published online July 2025 |
+| [Data Recovery in Mobile Forensics: Leveraging Open-Source Tools for Physical Acquisition and Analysis](https://eforensicsmag.com/product/data-recovery/) | *eForensics Magazine*, Vol. 12, No. 05, 2024 |
 
-## 🚀 Featured Projects
+## Experience
 
-### 🌍 [Geolocation-Based Threat Analysis in Azure Sentinel](#)
-Integrated Azure Sentinel with Windows Event Viewer and third-party geolocation APIs to map global threat origins for richer cyber threat intelligence visualization.  
-`Azure Sentinel` · `Windows Event Viewer` · `Geolocation APIs`
+**Cyber Security Researcher (part-time) · PES University**  
+*Jul 2026 – Present*
 
-### 💳 [UPI Security Assessment — Hard Binding Mechanism](#)
-Comparative security study of UPI 1.0 vs. 2.0. Captured real-time packets from Google Pay and PhonePe on rooted Android devices to assess hard-binding effectiveness and identify protocol weaknesses.  
-`MitmProxy` · `Burp Suite` · `ADB` · `Rooted Android`
+- Build OSINT and dark web monitoring workflows for collection, enrichment, and triage.
+- Develop Project ANVESHAK and research Android payment app behavior.
 
-### ⌚ [Wearable Forensics Research](#)
-Extracted and analyzed forensic artifacts from fitness bands and smartwatches, revealing vulnerabilities and demonstrating the forensic value of wearables in digital investigations.  
-`MitmProxy` · `Wireshark` · `Fitbit/Garmin APIs` · `Open-Source Forensic Tools`
+**Cyber Security Analyst · ZeroFox India**  
+*Jul 2025 – Jul 2026*
 
-### 🖥️ [Active Directory Administration](#)
-Configured and managed AD services — DNS/DHCP, file-server permissions, Remote Access Server with NAT/PAT — and automated user provisioning/deprovisioning with PowerShell.  
-`Windows Server 2019` · `PowerShell` · `Oracle VirtualBox`
+- Investigated threats across underground forums, Telegram, and ransomware leak sites. Enriched indicators of compromise and mapped adversary activity to MITRE ATT&CK.
+- Triaged alerts involving leaked credentials, phishing, and impersonation, and coordinated escalations and remediation with internal teams.
 
-> Replace the `#` links with your actual repository URLs once they're published.
+**Research Assistant and Research Intern · C-ISFCR, PES University**  
+*Research Assistant, May 2024 – Jul 2025 · Research Intern, Jan 2024 – May 2024*
 
----
+- Researched mobile and wearable artifact recovery, UPI payment security, and insider threats.
+- Helped set up the digital forensics lab, mentored students, and contributed to course materials. [Digital Forensics course repository](https://github.com/TeAcHaCk/Digital-Forensics-2025)
 
-## 🛠️ Technical Skills
+## Technical skills
 
-### Digital Forensics & Incident Response
-![Autopsy](https://img.shields.io/badge/-Autopsy-2C3E50?&style=for-the-badge&logoColor=white)
-![FTK](https://img.shields.io/badge/-FTK-1F4E79?&style=for-the-badge&logoColor=white)
-![Volatility](https://img.shields.io/badge/-Volatility-AA0000?&style=for-the-badge&logoColor=white)
-![Oxygen Forensics](https://img.shields.io/badge/-Oxygen_Forensics-0098DA?&style=for-the-badge&logoColor=white)
-![KAPE](https://img.shields.io/badge/-KAPE-5D3FD3?&style=for-the-badge&logoColor=white)
-![ADB](https://img.shields.io/badge/-ADB-3DDC84?&style=for-the-badge&logo=android&logoColor=white)
+| Area | Tools and methods |
+| --- | --- |
+| Digital forensics | Volatility 3, Autopsy, FTK, Magnet AXIOM, Oxygen Forensic Detective, KAPE, ADB, SQLite |
+| Network and mobile analysis | Wireshark, tshark, mitmproxy, Burp Suite, Frida |
+| Threat intelligence and SOC | ZeroFox, Splunk, Microsoft Sentinel, VirusTotal, OSINT, IOC enrichment, MITRE ATT&CK |
+| Automation and platforms | Python, FastAPI, PowerShell, Bash, C/C++, Java, Linux, Windows Server |
 
-### Network & Traffic Analysis
-![Wireshark](https://img.shields.io/badge/-Wireshark-1679A7?&style=for-the-badge&logo=Wireshark&logoColor=white)
-![MitmProxy](https://img.shields.io/badge/-MitmProxy-7C4DFF?&style=for-the-badge&logoColor=white)
-![Burp Suite](https://img.shields.io/badge/-Burp_Suite-FF6633?&style=for-the-badge&logoColor=white)
-![Nmap](https://img.shields.io/badge/-Nmap-214478?&style=for-the-badge&logoColor=white)
+## Recognition and training
 
-### SIEM & SOC Operations
-![Splunk](https://img.shields.io/badge/-Splunk-000000?&style=for-the-badge&logo=Splunk&logoColor=white)
-![Azure Sentinel](https://img.shields.io/badge/-Azure_Sentinel-0078D4?&style=for-the-badge&logo=microsoftazure&logoColor=white)
-![ZeroFox](https://img.shields.io/badge/-ZeroFox_Platform-E31837?&style=for-the-badge&logoColor=white)
+- **Oxygen Forensics Professional Development Award (2025):** One of two students selected globally through the Oxygen Forensics Scholarship Program.
+- **DFIR workshop, PES University (April 2026):** Developed seven forensic capture-the-flag challenges for hands-on training.
+- **Training:** Tata Cybersecurity Analyst Job Simulation (Forage), Mobile and Cloud Forensics (3rd Eye Techno Solutions), and LFD103 (The Linux Foundation).
 
-### Operating Systems
-![Kali Linux](https://img.shields.io/badge/-Kali_Linux-557C94?&style=for-the-badge&logo=kalilinux&logoColor=white)
-![Windows Server](https://img.shields.io/badge/-Windows_Server-0078D6?&style=for-the-badge&logo=windows&logoColor=white)
-![Linux](https://img.shields.io/badge/-Linux-FCC624?&style=for-the-badge&logo=linux&logoColor=black)
+<details>
+<summary>Earlier lab projects</summary>
 
-### Programming & Scripting
-![Python](https://img.shields.io/badge/-Python-3776AB?&style=for-the-badge&logo=python&logoColor=white)
-![C/C++](https://img.shields.io/badge/-C/C++-00599C?&style=for-the-badge&logo=c&logoColor=white)
-![Java](https://img.shields.io/badge/-Java-007396?&style=for-the-badge&logo=java&logoColor=white)
-![PowerShell](https://img.shields.io/badge/-PowerShell-5391FE?&style=for-the-badge&logo=powershell&logoColor=white)
-![Bash](https://img.shields.io/badge/-Bash-4EAA25?&style=for-the-badge&logo=gnubash&logoColor=white)
+- **Geolocation-based threat analysis:** Used Microsoft Sentinel, Windows event logs, and IP geolocation data to visualize the origin of suspicious activity.
+- **Active Directory administration:** Configured DNS, DHCP, and file permissions in a Windows Server lab and automated account provisioning with PowerShell.
+
+</details>
 
 ---
 
-## 📜 Certifications
-
-- 🥇 **Professional Development Award** — Oxygen Forensics Scholarship Program
-- 🛡️ **Tata Cybersecurity Analyst Job Simulation** — Forage
-- 🔍 **Digital Forensics Internship** — ISFCR, PES University
-- 📱 **Mobile and Cloud Forensics** — 3rd Eye Techno Solutions Pvt Ltd
-- 🐧 **LFD103: A Beginner's Guide to Linux Kernel Development** — The Linux Foundation
-
----
-
-## 🏆 Achievements
-
-- 🌍 **Oxygen Forensics Scholarship Award (2025)** — One of only two students selected globally for excellence in Digital Forensics and Incident Response
-- 📰 **Published Author** — Featured in *eForensics Magazine* for contributions to mobile forensic data recovery
-- 👨‍🏫 **Mentor & Curriculum Contributor** — Helped frame forensic short-course syllabi at PES University; mentored interns in mobile forensics and threat intelligence
-
----
-
-## 📊 GitHub Stats
-
-![Ankit's GitHub Stats](https://github-readme-stats.vercel.app/api?username=TeAcHaCk&show_icons=true&theme=tokyonight&hide_border=true)
-
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=TeAcHaCk&layout=compact&theme=tokyonight&hide_border=true)
-
----
-
-## 📫 Let's Connect
-
-- 📧 **Email:** borkarankitank@gmail.com
-- 💼 **LinkedIn:** [ankit-borkar-056552191](https://www.linkedin.com/in/ankit-borkar-056552191/)
-- 🐙 **GitHub:** [@TeAcHaCk](https://github.com/TeAcHaCk)
-
----
-
-⭐ *Always exploring ways to bridge research and operational security. Open to collaboration on forensics, threat intel, and SOC automation projects.*
+I’m open to DFIR and threat intelligence roles, applied security research, and speaking opportunities. [Explore my portfolio](https://teachack.github.io/) or [get in touch](mailto:borkarankitank@gmail.com).
